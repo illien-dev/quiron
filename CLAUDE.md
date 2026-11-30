@@ -4,7 +4,7 @@ This checkout is the skill: the root `SKILL.md` is the instructions, `scripts/` 
 
 `.upstream/`: gitignored clones of similar skills, reference only, never shipped. Weekly intake: `/upstream-sync`.
 
-`main` is protected: work on a `<type>/<lowercase-words-with-hyphens>` branch (`feat/`, `fix/`, `docs/`...) and open a pull request against `main`.
+`main` is protected: branch as `<type>/<lowercase-hyphenated-words>` (`feat/`, `fix/`, `docs/`) and open a pull request against it.
 
 ## The rule for every change
 
@@ -23,7 +23,7 @@ Any Markdown a person reads (READMEs, `CONTRIBUTING.md`, any new one) is written
 
 ## Commands
 
-Python 3 standard library only, no build (`eval/e2e/` is the exception). Texts under ~120 words or 8 sentences return no measurement.
+Python 3 stdlib only, no build (except `eval/e2e/`). Texts under ~120 words or 8 sentences return no measurement.
 
 ```sh
 python3 scripts/aimeter.py [--json] FILE     # 23 rates vs bands.json
