@@ -1,0 +1,53 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "assets/brand/brand-book.html"
+        ],
+        "createdAt": "2026-11-30T06:05:11.069Z",
+        "reason": "Claude: kothar brand-book template, a fixed 1120x630 print deck whose micro captions, tight display leading and Inter report face are the template's design"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          "assets/brand/brand-book.html"
+        ],
+        "createdAt": "2026-11-30T06:05:11.138Z",
+        "reason": "Claude: kothar brand-book template, a fixed 1120x630 print deck whose micro captions, tight display leading and Inter report face are the template's design"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "assets/brand/brand-book.html"
+        ],
+        "createdAt": "2026-11-30T06:05:11.195Z",
+        "reason": "Claude: kothar brand-book template, a fixed 1120x630 print deck whose micro captions, tight display leading and Inter report face are the template's design"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "assets/brand/brand-book.html"
+        ],
+        "createdAt": "2026-11-30T06:05:11.258Z",
+        "reason": "Claude: kothar brand-book template, a fixed 1120x630 print deck whose micro captions, tight display leading and Inter report face are the template's design"
+      },
+      {
+        "rule": "overused-font",
+        "value": "*",
+        "files": [
+          "assets/brand/brand-book.html"
+        ],
+        "createdAt": "2026-11-30T06:05:11.323Z",
+        "reason": "Claude: kothar brand-book template, a fixed 1120x630 print deck whose micro captions, tight display leading and Inter report face are the template's design"
+      }
+    ]
+  }
+}
