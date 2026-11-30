@@ -7,13 +7,13 @@ abstract: >-
   writing published before ChatGPT.
 type: software
 authors:
-  - alias: ilien
-    website: "https://github.com/ilien-dev"
+  - alias: illien
+    website: "https://github.com/illien-dev"
 version: 1.5.0
 date-released: "2026-11-13"
 license: AGPL-3.0-only
-repository-code: "https://github.com/ilien-dev/quiron"
-url: "https://quiron.ilien.dev/"
+repository-code: "https://github.com/illien-dev/quiron"
+url: "https://quiron.illien.dev/"
 keywords:
   - AI humanizer
   - AI writing

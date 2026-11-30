@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://quiron.ilien.dev/sitemap.xml
+Sitemap: https://quiron.illien.dev/sitemap.xml

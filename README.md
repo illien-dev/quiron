@@ -18,8 +18,8 @@
   <img alt="Python 3 standard library only" src="https://img.shields.io/badge/python-3%20stdlib%20only-20201E?style=flat-square">
   <img alt="Registers: blog, fiction, Spanish" src="https://img.shields.io/badge/registers-blog%20%C2%B7%20fiction%20%C2%B7%20es-B5563A?style=flat-square">
   <img alt="Claude Code skill" src="https://img.shields.io/badge/Claude%20Code-skill-F7EEDB?style=flat-square&labelColor=20201E">
-  <a href="https://skills.sh/ilien-dev/quiron/quiron"><img alt="skills.sh installs" src="https://skills.sh/b/ilien-dev/quiron"></a>
-  <a href="https://quiron.ilien.dev/"><img alt="Website" src="https://img.shields.io/badge/website-quiron.ilien.dev-B5563A?style=flat-square"></a>
+  <a href="https://skills.sh/illien-dev/quiron/quiron"><img alt="skills.sh installs" src="https://skills.sh/b/illien-dev/quiron"></a>
+  <a href="https://quiron.illien.dev/"><img alt="Website" src="https://img.shields.io/badge/website-quiron.illien.dev-B5563A?style=flat-square"></a>
 </p>
 
 Hand it a draft and ask it to humanize the text, or to make a README sound less like
@@ -32,7 +32,7 @@ With the [skills](https://skills.sh) CLI, for Claude Code and every other agent 
 supports, Gemini CLI and GitHub Copilot among them:
 
 ```sh
-npx skills add ilien-dev/quiron
+npx skills add illien-dev/quiron
 ```
 
 It needs no API key. It runs on the model you already use, and the scripts need nothing
@@ -43,7 +43,7 @@ beyond the Python 3 standard library.
 Run these two commands inside Claude Code:
 
 ```
-/plugin marketplace add ilien-dev/quiron
+/plugin marketplace add illien-dev/quiron
 /plugin install quiron@quiron
 ```
 
@@ -230,4 +230,4 @@ is a hybrid too. The model does the drafting, and the human part has to come fro
 Free to use and change, under the [GNU AGPL v3](LICENSE) with one added term
 in [`NOTICE`](NOTICE). Any work built on Quirón has to stay open under the same license,
 including a modified version offered as a network service, and has to credit the
-original: "Based on Quirón by ilien", with a link to this repository.
+original: "Based on Quirón by illien", with a link to this repository.
