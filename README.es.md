@@ -18,8 +18,8 @@
   <img alt="Solo la biblioteca estándar de Python 3" src="https://img.shields.io/badge/python-3%20stdlib%20only-20201E?style=flat-square">
   <img alt="Registros: blog, ficción, español" src="https://img.shields.io/badge/registers-blog%20%C2%B7%20fiction%20%C2%B7%20es-B5563A?style=flat-square">
   <img alt="Skill de Claude Code" src="https://img.shields.io/badge/Claude%20Code-skill-F7EEDB?style=flat-square&labelColor=20201E">
-  <a href="https://skills.sh/ilien-dev/quiron/quiron"><img alt="Instalaciones en skills.sh" src="https://skills.sh/b/ilien-dev/quiron"></a>
-  <a href="https://quiron.ilien.dev/"><img alt="Sitio web" src="https://img.shields.io/badge/website-quiron.ilien.dev-B5563A?style=flat-square"></a>
+  <a href="https://skills.sh/illien-dev/quiron/quiron"><img alt="Instalaciones en skills.sh" src="https://skills.sh/b/illien-dev/quiron"></a>
+  <a href="https://quiron.illien.dev/"><img alt="Sitio web" src="https://img.shields.io/badge/website-quiron.illien.dev-B5563A?style=flat-square"></a>
 </p>
 
 Dale un borrador a tu agente y pídele que lo humanice, o que un README suene menos a
@@ -32,7 +32,7 @@ Con la CLI de [skills](https://skills.sh) se instala en Claude Code y en los dem
 que soporta, entre ellos Gemini CLI y GitHub Copilot:
 
 ```sh
-npx skills add ilien-dev/quiron
+npx skills add illien-dev/quiron
 ```
 
 No hace falta ninguna API key. Corre sobre el modelo que ya usas, y los scripts no piden
@@ -43,7 +43,7 @@ nada fuera de la biblioteca estándar de Python 3.
 Ejecuta estos dos comandos dentro de Claude Code:
 
 ```
-/plugin marketplace add ilien-dev/quiron
+/plugin marketplace add illien-dev/quiron
 /plugin install quiron@quiron
 ```
 
@@ -245,5 +245,5 @@ humana tiene que venir de ti.
 Puedes usarlo y modificarlo libremente bajo la [GNU AGPL v3](LICENSE), con un término
 añadido en [`NOTICE`](NOTICE). Cualquier trabajo basado en Quirón tiene que seguir abierto
 bajo la misma licencia, también una versión modificada que se ofrezca como servicio en
-red, y tiene que dar crédito al original: "Based on Quirón by ilien", con un enlace a este
+red, y tiene que dar crédito al original: "Based on Quirón by illien", con un enlace a este
 repositorio.

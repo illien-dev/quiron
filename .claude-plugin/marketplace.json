@@ -2,8 +2,8 @@
   "name": "quiron",
   "description": "Quirón, an AI humanizer skill that checks prose against measured human baselines.",
   "owner": {
-    "name": "ilien",
-    "url": "https://github.com/ilien-dev"
+    "name": "illien",
+    "url": "https://github.com/illien-dev"
   },
   "plugins": [
     {
@@ -12,11 +12,11 @@
       "version": "1.5.0",
       "description": "AI humanizer skill: removes AI slop and the signs of AI writing from prose, then measures the rewrite against human baselines.",
       "author": {
-        "name": "ilien",
-        "url": "https://github.com/ilien-dev"
+        "name": "illien",
+        "url": "https://github.com/illien-dev"
       },
-      "homepage": "https://github.com/ilien-dev/quiron",
-      "repository": "https://github.com/ilien-dev/quiron",
+      "homepage": "https://github.com/illien-dev/quiron",
+      "repository": "https://github.com/illien-dev/quiron",
       "license": "AGPL-3.0-only",
       "keywords": [
         "humanizer",
