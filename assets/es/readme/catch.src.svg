@@ -1,0 +1,58 @@
+<!--palette
+bg     #17191C #F3F1EC
+panel  #1F2226 #FBFAF7
+page   #25282D #FFFFFF
+edge   #3E434A #CFCAC0
+line   #2C3035 #E2DED5
+band   #343A42 #E6E1D6
+ink    #F3F1EC #17191C
+body   #C8C5BE #3A3C40
+quiet  #8F8C86 #66645F
+muted  #8F8C86 #66645F
+accent #EC7A56 #B23A1A
+mark   #C8401E #C8401E
+-->
+<!--brief
+claim: the checklist finds the signs of AI writing in a real draft and names each one
+source: eval/ai/blog/e2e-raw/aspittel-782713.md, lines from its opening; audit.py --brief flags A8 em dashes, A6a triads and A32 announcing (2026-12-01)
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 448" role="img" aria-label="Un borrador escrito por un asistente, de cinco líneas. Un marcador baja por el margen y subraya por turnos tres señales de texto de IA: una raya, una lista de tres y un arranque que anuncia el texto. Cada una recibe una etiqueta con su nombre.">
+<style>
+@keyframes bd{to{transform:translate(0px,-12px)}}.bd{animation:bd 3s linear infinite}
+@keyframes lead{0%{transform:translateY(0);opacity:0}4%{opacity:1}14%{transform:translateY(0);animation-timing-function:cubic-bezier(.4,0,.2,1)}22%{transform:translateY(52px)}38%{transform:translateY(52px);animation-timing-function:cubic-bezier(.4,0,.2,1)}46%{transform:translateY(130px)}78%{transform:translateY(130px);opacity:1}84%,100%{transform:translateY(130px);opacity:0}}
+.lead{animation:lead 12s infinite}
+@keyframes u0{0%{transform:scaleX(0);opacity:0}5%{transform:scaleX(0);opacity:1}10%,86%{transform:scaleX(1);opacity:1}89%,100%{transform:scaleX(1);opacity:0}}.u0{animation:u0 12s cubic-bezier(0,0,.2,1) infinite;transform-box:fill-box;transform-origin:0 50%}
+@keyframes c0{0%,10%{transform:translateX(-12px);opacity:0}14%,86%{transform:translateX(0);opacity:1}89%,100%{transform:translateX(0);opacity:0}}.c0{animation:c0 12s cubic-bezier(0,0,.2,1) infinite}
+@keyframes u1{0%{transform:scaleX(0);opacity:0}23%{transform:scaleX(0);opacity:1}28%,89%{transform:scaleX(1);opacity:1}92%,100%{transform:scaleX(1);opacity:0}}.u1{animation:u1 12s cubic-bezier(0,0,.2,1) infinite;transform-box:fill-box;transform-origin:0 50%}
+@keyframes c1{0%,28%{transform:translateX(-12px);opacity:0}32%,89%{transform:translateX(0);opacity:1}92%,100%{transform:translateX(0);opacity:0}}.c1{animation:c1 12s cubic-bezier(0,0,.2,1) infinite}
+@keyframes u2{0%{transform:scaleX(0);opacity:0}47%{transform:scaleX(0);opacity:1}52%,92%{transform:scaleX(1);opacity:1}95%,100%{transform:scaleX(1);opacity:0}}.u2{animation:u2 12s cubic-bezier(0,0,.2,1) infinite;transform-box:fill-box;transform-origin:0 50%}
+@keyframes c2{0%,52%{transform:translateX(-12px);opacity:0}56%,92%{transform:translateX(0);opacity:1}95%,100%{transform:translateX(0);opacity:0}}.c2{animation:c2 12s cubic-bezier(0,0,.2,1) infinite}
+</style>
+<rect width="1280" height="448" fill="$bg"/>
+<g id="backdrop" data-backdrop="scan rise"><defs><pattern id="bd-scan" width="8" height="12" patternUnits="userSpaceOnUse"><rect width="8" height="1.5" fill="$line"/></pattern></defs><rect x="-8" y="-12" width="1296" height="472" fill="url(#bd-scan)" class="bd"/></g>
+<text id="eyebrow" class="m" font-size="14" letter-spacing="2" fill="$accent" x="64" y="56">LO QUE DETECTA</text>
+<text id="title" class="b" font-size="40" fill="$ink" x="64" y="108">Las señales de IA, con su nombre</text>
+<text id="sub" class="s" font-size="20" fill="$body" x="64" y="146">En un tutorial escrito por un asistente, de las pruebas del repo.</text>
+<g id="stage">
+<rect x="64" y="172" width="736" height="252" rx="12" fill="$page" stroke="$edge" stroke-width="1.5"/><rect x="824" y="172" width="392" height="252" rx="12" fill="$panel" stroke="$edge" stroke-width="1.5"/>
+<text x="88" y="201" class="m" font-size="15" fill="$body">draft.md</text>
+<rect x="64" y="214" width="736" height="1.5" fill="$line"/>
+<text x="112" y="240" class="m" font-size="16" fill="$body" xml:space="preserve">Lo difícil es todo lo que rodea a ese pago—</text>
+<text x="112" y="266" class="m" font-size="16" fill="$body" xml:space="preserve">autenticación, webhooks, estado de facturación,</text>
+<text x="112" y="292" class="m" font-size="16" fill="$body" xml:space="preserve">reintentos, cancelaciones y evitar que alguien</text>
+<text x="112" y="318" class="m" font-size="16" fill="$body" xml:space="preserve">use funciones por las que ya no paga.</text>
+<text x="112" y="370" class="m" font-size="16" fill="$body" xml:space="preserve">En este tutorial, vamos a construir la base</text>
+<rect x="112" y="386" width="300" height="7" rx="3.5" fill="$line"/><rect x="112" y="402" width="210" height="7" rx="3.5" fill="$line"/>
+<rect x="440" y="386" width="140" height="7" rx="3.5" fill="$line"/>
+<text x="848" y="201" class="m" font-size="15" fill="$body">audit.py</text><rect x="824" y="214" width="392" height="1.5" fill="$line"/>
+<rect class="u0" x="515.2" y="245" width="12.0" height="3.5" rx="1.75" fill="$mark"/>
+<g data-kit="chip" class="c0"><rect x="848" y="221" width="72" height="28" rx="14" fill="$panel" stroke="$accent" stroke-width="1.5"/><text x="884.0" y="239.9" class="s" font-size="16" fill="$accent" text-anchor="middle">raya</text></g>
+<rect class="u1" x="112.0" y="297" width="326.4" height="3.5" rx="1.75" fill="$mark"/>
+<g data-kit="chip" class="c1"><rect x="848" y="273" width="159" height="28" rx="14" fill="$panel" stroke="$accent" stroke-width="1.5"/><text x="927.5" y="291.9" class="s" font-size="16" fill="$accent" text-anchor="middle">lista de tres</text></g>
+<path d="M446.4 287H836" class="c1" fill="none" stroke="$edge" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect class="u2" x="112.0" y="375" width="240.0" height="3.5" rx="1.75" fill="$mark"/>
+<g data-kit="chip" class="c2"><rect x="848" y="351" width="188" height="28" rx="14" fill="$panel" stroke="$accent" stroke-width="1.5"/><text x="942.0" y="369.9" class="s" font-size="16" fill="$accent" text-anchor="middle">anuncia el texto</text></g>
+<path d="M360.0 365H836" class="c2" fill="none" stroke="$edge" stroke-width="1.5" stroke-dasharray="3 5"/>
+<g transform="translate(84 235)"><circle class="lead" opacity="0" r="10" fill="$mark"/></g>
+</g>
+</svg>
