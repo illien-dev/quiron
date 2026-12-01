@@ -1,0 +1,115 @@
+<!--palette
+bg     #17191C #F3F1EC
+panel  #1F2226 #FBFAF7
+page   #25282D #FFFFFF
+edge   #3E434A #CFCAC0
+line   #2C3035 #E2DED5
+band   #343A42 #E6E1D6
+ink    #F3F1EC #17191C
+body   #C8C5BE #3A3C40
+quiet  #8F8C86 #66645F
+muted  #8F8C86 #66645F
+accent #EC7A56 #B23A1A
+mark   #C8401E #C8401E
+-->
+<!--brief
+claim: rewriting the style alone still reads as AI; the writer's own notes are what moved blind judges
+source: SKILL.md judge table (four Claude Opus judges, twelve posts each): human 0 of 12, rewrite 12 of 12, + voice samples 12 of 12, + notes 3 of 12; later rounds 7 of 12 and 8 of 8 are said in the README text
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 448" role="img" aria-label="Cuatro filas de doce posts cada una, leídos por jueces a ciegas. Originales humanos: ninguno juzgado IA. Una reescritura que solo cambió el estilo: doce de doce juzgados IA. Lo mismo con dos posts del autor como muestra: sigue en doce de doce. Al añadir las notas del autor, un marcador recorre la fila y nueve posts pasan a juzgados humanos; quedan tres de doce juzgados IA.">
+<style>
+@keyframes bd{to{transform:translate(0px,-12px)}}.bd{animation:bd 3s linear infinite}
+@keyframes walk{0%{transform:translateX(0);opacity:0}5%{opacity:1}8.0%{transform:translateX(0px)}12.4%{transform:translateX(40px)}16.7%{transform:translateX(80px)}21.1%{transform:translateX(120px)}25.5%{transform:translateX(160px)}29.8%{transform:translateX(200px)}34.2%{transform:translateX(240px)}38.5%{transform:translateX(280px)}42.9%{transform:translateX(320px)}47.3%{transform:translateX(360px)}51.6%{transform:translateX(400px)}56.0%{transform:translateX(440px)}84%{transform:translateX(440px);opacity:1}88%,100%{transform:translateX(440px);opacity:0}}.walk{animation:walk 12s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes walkf{0%,100%{opacity:1}}
+@keyframes h0{0%,9.5%{opacity:0}12.0%,88.0%{opacity:1}90.5%,100%{opacity:0}}.h0{animation:h0 12s ease-in-out infinite}
+@keyframes a0{0%,9.5%{opacity:1}12.0%,88.0%{opacity:0}90.5%,100%{opacity:1}}.a0{animation:a0 12s ease-in-out infinite}
+@keyframes h1{0%,13.9%{opacity:0}16.4%,88.6%{opacity:1}91.1%,100%{opacity:0}}.h1{animation:h1 12s ease-in-out infinite}
+@keyframes a1{0%,13.9%{opacity:1}16.4%,88.6%{opacity:0}91.1%,100%{opacity:1}}.a1{animation:a1 12s ease-in-out infinite}
+@keyframes h3{0%,22.6%{opacity:0}25.1%,89.8%{opacity:1}92.3%,100%{opacity:0}}.h3{animation:h3 12s ease-in-out infinite}
+@keyframes a3{0%,22.6%{opacity:1}25.1%,89.8%{opacity:0}92.3%,100%{opacity:1}}.a3{animation:a3 12s ease-in-out infinite}
+@keyframes h4{0%,27.0%{opacity:0}29.5%,90.4%{opacity:1}92.9%,100%{opacity:0}}.h4{animation:h4 12s ease-in-out infinite}
+@keyframes a4{0%,27.0%{opacity:1}29.5%,90.4%{opacity:0}92.9%,100%{opacity:1}}.a4{animation:a4 12s ease-in-out infinite}
+@keyframes h5{0%,31.3%{opacity:0}33.8%,91.0%{opacity:1}93.5%,100%{opacity:0}}.h5{animation:h5 12s ease-in-out infinite}
+@keyframes a5{0%,31.3%{opacity:1}33.8%,91.0%{opacity:0}93.5%,100%{opacity:1}}.a5{animation:a5 12s ease-in-out infinite}
+@keyframes h7{0%,40.0%{opacity:0}42.5%,92.2%{opacity:1}94.7%,100%{opacity:0}}.h7{animation:h7 12s ease-in-out infinite}
+@keyframes a7{0%,40.0%{opacity:1}42.5%,92.2%{opacity:0}94.7%,100%{opacity:1}}.a7{animation:a7 12s ease-in-out infinite}
+@keyframes h8{0%,44.4%{opacity:0}46.9%,92.8%{opacity:1}95.3%,100%{opacity:0}}.h8{animation:h8 12s ease-in-out infinite}
+@keyframes a8{0%,44.4%{opacity:1}46.9%,92.8%{opacity:0}95.3%,100%{opacity:1}}.a8{animation:a8 12s ease-in-out infinite}
+@keyframes h9{0%,48.8%{opacity:0}51.3%,93.4%{opacity:1}95.9%,100%{opacity:0}}.h9{animation:h9 12s ease-in-out infinite}
+@keyframes a9{0%,48.8%{opacity:1}51.3%,93.4%{opacity:0}95.9%,100%{opacity:1}}.a9{animation:a9 12s ease-in-out infinite}
+@keyframes h11{0%,57.5%{opacity:0}60.0%,94.6%{opacity:1}97.1%,100%{opacity:0}}.h11{animation:h11 12s ease-in-out infinite}
+@keyframes a11{0%,57.5%{opacity:1}60.0%,94.6%{opacity:0}97.1%,100%{opacity:1}}.a11{animation:a11 12s ease-in-out infinite}
+@keyframes nb{0%,58%{opacity:1}62%,94%{opacity:0}98%,100%{opacity:1}}.nb{animation:nb 12s ease-in-out infinite}
+@keyframes na{0%,58%{opacity:0}62%,94%{opacity:1}98%,100%{opacity:0}}.na{animation:na 12s ease-in-out infinite}
+@keyframes cue{0%,2%{opacity:.6}8%,56%{opacity:1}64%,100%{opacity:.6}}.cue{animation:cue 12s ease-in-out infinite}
+</style>
+<rect width="1280" height="448" fill="$bg"/>
+<g id="backdrop" data-backdrop="scan rise"><defs><pattern id="bd-scan" width="8" height="12" patternUnits="userSpaceOnUse"><rect width="8" height="1.5" fill="$line"/></pattern></defs><rect x="-8" y="-12" width="1296" height="472" fill="url(#bd-scan)" class="bd"/></g>
+<text id="eyebrow" class="m" font-size="14" letter-spacing="2" fill="$accent" x="64" y="56">QUÉ CONVENCIÓ AL JURADO</text>
+<text id="title" class="b" font-size="40" fill="$ink" x="64" y="108">Solo el estilo seguía pareciendo IA</text>
+<text id="sub" class="s" font-size="20" fill="$body" x="64" y="146">Primera ronda: jueces a ciegas dijeron si cada post era de IA.</text>
+<g id="stage">
+<rect x="64" y="172" width="1152" height="252" rx="12" fill="$panel" stroke="$edge" stroke-width="1.5"/>
+<text x="404" y="200" class="s" font-size="14" fill="$quiet">cada cuadro es un post</text>
+<rect x="900" y="187" width="14" height="16" rx="3" fill="$mark"/><text x="922" y="200" class="s" font-size="14" fill="$quiet">juzgado IA</text>
+<rect x="1040" y="188" width="14" height="16" rx="3" fill="none" stroke="$ink" stroke-width="1.5"/><text x="1062" y="200" class="s" font-size="14" fill="$quiet">juzgado humano</text>
+<text x="88" y="247" class="s" font-size="17" fill="$ink">originales humanos</text>
+<rect x="404" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="444" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="484" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="524" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="564" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="604" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="644" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="684" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="724" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="764" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="804" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<rect x="844" y="226" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/>
+<text class="m" x="900" y="247" font-size="17" fill="$body">0 de 12</text>
+<text x="88" y="295" class="s" font-size="17" fill="$ink">reescritura, solo estilo</text>
+<rect x="404" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="444" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="484" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="524" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="564" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="604" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="644" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="684" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="724" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="764" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="804" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="844" y="274" width="28" height="32" rx="5" fill="$mark"/>
+<text class="m" x="900" y="295" font-size="17" fill="$body">12 de 12</text>
+<text x="88" y="343" class="s" font-size="17" fill="$ink">+ dos posts tuyos</text>
+<rect x="404" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="444" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="484" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="524" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="564" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="604" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="644" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="684" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="724" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="764" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="804" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<rect x="844" y="322" width="28" height="32" rx="5" fill="$mark"/>
+<text class="m" x="900" y="343" font-size="17" fill="$body">12 de 12</text>
+<g class="cue"><text x="88" y="391" class="b" font-size="17" fill="$accent">+ tus notas</text></g>
+<g class="a0" opacity="0"><rect x="404" y="370" width="28" height="32" rx="5" fill="$mark"/></g><g class="h0"><rect x="404" y="370" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/></g>
+<g class="a1" opacity="0"><rect x="444" y="370" width="28" height="32" rx="5" fill="$mark"/></g><g class="h1"><rect x="444" y="370" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/></g>
+<rect x="484" y="370" width="28" height="32" rx="5" fill="$mark"/>
+<g class="a3" opacity="0"><rect x="524" y="370" width="28" height="32" rx="5" fill="$mark"/></g><g class="h3"><rect x="524" y="370" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/></g>
+<g class="a4" opacity="0"><rect x="564" y="370" width="28" height="32" rx="5" fill="$mark"/></g><g class="h4"><rect x="564" y="370" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/></g>
+<g class="a5" opacity="0"><rect x="604" y="370" width="28" height="32" rx="5" fill="$mark"/></g><g class="h5"><rect x="604" y="370" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/></g>
+<rect x="644" y="370" width="28" height="32" rx="5" fill="$mark"/>
+<g class="a7" opacity="0"><rect x="684" y="370" width="28" height="32" rx="5" fill="$mark"/></g><g class="h7"><rect x="684" y="370" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/></g>
+<g class="a8" opacity="0"><rect x="724" y="370" width="28" height="32" rx="5" fill="$mark"/></g><g class="h8"><rect x="724" y="370" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/></g>
+<g class="a9" opacity="0"><rect x="764" y="370" width="28" height="32" rx="5" fill="$mark"/></g><g class="h9"><rect x="764" y="370" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/></g>
+<rect x="804" y="370" width="28" height="32" rx="5" fill="$mark"/>
+<g class="a11" opacity="0"><rect x="844" y="370" width="28" height="32" rx="5" fill="$mark"/></g><g class="h11"><rect x="844" y="370" width="28" height="32" rx="5" fill="none" stroke="$ink" stroke-width="1.5"/></g>
+<text class="m nb" opacity="0" x="900" y="391" font-size="17" fill="$accent">12 de 12</text>
+<text class="m na" x="900" y="391" font-size="17" fill="$ink">3 de 12</text>
+<g transform="translate(398 364)"><rect class="walk" opacity="0" width="40" height="44" rx="8" fill="none" stroke="$accent" stroke-width="3"/></g>
+</g>
+</svg>

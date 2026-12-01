@@ -1,0 +1,125 @@
+{
+  "audience": "general",
+  "audience_confirmed": true,
+  "sentence": "People who write with an AI assistant hand Quirón a draft and get back a rewrite that reads like a person wrote it, with a measurement against real human writing that says whether it does.",
+  "language": "en",
+  "translations": [
+    "README.es.md"
+  ],
+  "unfinished": [],
+  "captures_agreed": false,
+  "backdrop": "scan rise",
+  "hero": {
+    "file": "assets/hero.src.svg",
+    "shows": [
+      "draft card",
+      "rewrite card",
+      "meter rows",
+      "human band",
+      "count 13 to 23"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "The signs of AI writing it catches",
+      "role": "demo",
+      "docs": "references/patterns.md",
+      "picture": {
+        "file": "assets/readme/catch.src.svg",
+        "type": "drawn",
+        "claim": "It reads a real AI draft and underlines each sign of AI writing, naming each one: an em dash, a list of three, an opening that announces the post.",
+        "shows": [
+          "draft.md page",
+          "underlined phrases",
+          "named labels",
+          "reading marker"
+        ]
+      }
+    },
+    {
+      "heading": "How it measures the rewrite",
+      "role": "how",
+      "docs": "eval/README.md",
+      "picture": {
+        "file": "assets/readme/measure.src.svg",
+        "type": "drawn",
+        "claim": "A measure of the text is compared with the range of human posts; the draft sits on the AI side, a rewrite can overshoot the other way, and the right one lands inside the band.",
+        "shows": [
+          "dot plot of human posts",
+          "shaded band",
+          "moving marker",
+          "verdict label"
+        ]
+      }
+    },
+    {
+      "heading": "Make AI text sound human: start from your notes",
+      "role": "results",
+      "docs": null,
+      "picture": {
+        "file": "assets/readme/judges.src.svg",
+        "type": "drawn",
+        "claim": "Blind judges still called a style-only rewrite AI every time; adding the writer's own notes turned most verdicts to human.",
+        "shows": [
+          "rows of post squares",
+          "judged AI and judged human",
+          "walking frame",
+          "counts of 12"
+        ]
+      }
+    },
+    {
+      "heading": "Install",
+      "role": "install",
+      "docs": null,
+      "picture": null
+    },
+    {
+      "heading": "Use",
+      "role": "use",
+      "docs": "references/numbers.md",
+      "picture": null
+    },
+    {
+      "heading": "How it differs from other humanizer skills",
+      "role": "compare",
+      "docs": null,
+      "picture": null
+    },
+    {
+      "heading": "FAQ",
+      "role": "faq",
+      "docs": null,
+      "picture": null
+    },
+    {
+      "heading": "The name",
+      "role": "about",
+      "docs": null,
+      "picture": {
+        "file": "assets/readme/name.src.svg",
+        "type": "drawn",
+        "claim": "The logo is a Q whose tail is a gauge needle that swings and settles on a short scale of human writing.",
+        "shows": [
+          "Q mark",
+          "swinging needle",
+          "scale ticks",
+          "three labels"
+        ]
+      }
+    },
+    {
+      "heading": "License",
+      "role": "license",
+      "docs": null,
+      "picture": null
+    }
+  ],
+  "assets": {
+    "icons": {
+      "family": "ph",
+      "variant": "bold",
+      "why": "The gauge Q is drawn with a heavy broad-pen stroke; Phosphor bold has the same weight and plain, technical outlines, which suits the lab-like tone."
+    }
+  }
+}

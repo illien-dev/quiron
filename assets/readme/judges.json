@@ -1,0 +1,86 @@
+{
+ "picture:catch.src.svg": {
+  "sha": "f8aa91388f637cba",
+  "pass": true,
+  "answer": "blind judge round 4: audit.py flags em dash, list of three, announces the post in draft.md",
+  "why": "matches the claim"
+ },
+ "section:The signs of AI writing it catches": {
+  "sha": "e09947107af34931",
+  "pass": true,
+  "answer": "reader round 4: checklist underlines AI-writing patterns, same three examples",
+  "why": "matches"
+ },
+ "picture:judges.src.svg": {
+  "sha": "cc05d01d9fff5c40",
+  "pass": true,
+  "answer": "blind judge round 4: style-only 12/12 judged AI, notes row drops to 3/12",
+  "why": "matches"
+ },
+ "section:Make AI text sound human: start from your notes": {
+  "sha": "a96b881cf5d82969",
+  "pass": true,
+  "answer": "reader round 4: style-only 12 of 12 AI, notes 3 of 12, later rounds weaker",
+  "why": "matches"
+ },
+ "picture:name.src.svg": {
+  "sha": "3e2d811b74c30f60",
+  "pass": true,
+  "answer": "blind judge round 4: Q drawn as a gauge, needle rests on a scale labelled human writing",
+  "why": "matches"
+ },
+ "section:The name": {
+  "sha": "05ef8fa06d31d3ef",
+  "pass": true,
+  "answer": "reader round 4: logo is a pen-drawn Q whose tail is a gauge needle on a scale of human writing",
+  "why": "matches"
+ },
+ "picture:measure.src.svg": {
+  "sha": "414f22d00583febf",
+  "pass": true,
+  "answer": "blind judge round 5: draft 354 AI side, overshoots, settles in band at 196",
+  "why": "matches"
+ },
+ "section:How it measures the rewrite": {
+  "sha": "c302b0cb946872f4",
+  "pass": true,
+  "answer": "reader round 5: rates vs human range, overshoot flagged too",
+  "why": "matches"
+ },
+ "icon:hero.src.svg#1": {
+  "sha": "1d2fafa6c18c4a65",
+  "pass": true,
+  "answer": "check mark, passed/confirmed, sure",
+  "why": "same as yes, it does this"
+ },
+ "icon:hero.src.svg#2": {
+  "sha": "02ddfa39f277e3b4",
+  "pass": true,
+  "answer": "check mark, passed/confirmed, sure",
+  "why": "same as yes, it does this"
+ },
+ "icon:hero.src.svg#3": {
+  "sha": "db8fd915a443985d",
+  "pass": true,
+  "answer": "check mark, passed/confirmed, sure",
+  "why": "same as yes, it does this"
+ },
+ "icon:hero.src.svg#4": {
+  "sha": "9a102d38e6c86075",
+  "pass": true,
+  "answer": "check mark, passed/confirmed, sure",
+  "why": "same as yes, it does this"
+ },
+ "icon:measure.src.svg#1": {
+  "sha": "dd5bbc91a54a8ec4",
+  "pass": true,
+  "answer": "check mark, passed/valid, sure",
+  "why": "matches passed, OK"
+ },
+ "readme": {
+  "sha": "d12f44e56d58d3ed",
+  "pass": true,
+  "answer": "reader round 5: skill that strips AI patterns and checks the rewrite against measured human writing, for people drafting with an AI assistant",
+  "why": "matches"
+ }
+}
