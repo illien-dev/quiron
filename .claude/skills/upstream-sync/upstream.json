@@ -15,8 +15,8 @@
     {
       "repo": "theclaymethod/unslop",
       "weight": "proven",
-      "reviewed": "17ed39c9d0b522f44190ff0c6233867eadee192a",
-      "reviewed_on": "2026-11-04"
+      "reviewed": "0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a",
+      "reviewed_on": "2026-12-14"
     },
     {
       "repo": "harshaneel/humanize",
@@ -27,8 +27,8 @@
     {
       "repo": "blader/humanizer",
       "weight": "popular",
-      "reviewed": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0",
-      "reviewed_on": "2026-11-04"
+      "reviewed": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
+      "reviewed_on": "2026-12-14"
     },
     {
       "repo": "hardikpandya/stop-slop",
@@ -45,8 +45,8 @@
     {
       "repo": "conorbronsdon/avoid-ai-writing",
       "weight": "popular",
-      "reviewed": "ccc8fc486c3a1dd6cc00be6258a6db3b12e801d3",
-      "reviewed_on": "2026-11-04"
+      "reviewed": "9dec4d1b394303d75fc9281fd0fa132c8b8c7b5f",
+      "reviewed_on": "2026-12-14"
     }
   ],
   "deferred": []
