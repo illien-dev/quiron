@@ -1037,7 +1037,7 @@
    "what": "steady",
    "outcome": "rejected",
    "measured": "per-entry rule on train, then QUIRON_BANDS=scripts/bands-fiction.json evaluate.py, held-out split, ai-train both months",
-   "result": "per entry: human train 3.4%, AI train 10.9% (Sept 3%, Nov 19%) passed; evaluate: held-out humans B1 TELL 0% -> 5%, AI-side mean 0.70 -> 0.75; checklist AUC down on 6 of 8 groups (opus 0.571 -> 0.559, opus55 0.733 -> 0.725, terra 0.826 -> 0.811), up on gpt61 0.838 -> 0.848; lexicon AUC mixed",
+   "result": "per entry: human train 3.4%, AI train 10.9% (Sept 3%, Nov 19%) passed; evaluate: held-out humans B1 TELL 0% -> 5%, AI-side mean 0.70 -> 0.75; checklist AUC down on 7 of 8 groups (opus 0.571 -> 0.559, opus55 0.694 -> 0.676, sonnet55 0.733 -> 0.725, terra 0.826 -> 0.811), up only on gpt61 0.838 -> 0.848; lexicon AUC mixed",
    "reason": "flags more held-out humans and lowers the checklist AUC",
    "retry_if": "-"
   },
@@ -1051,7 +1051,7 @@
    "outcome": "rejected",
    "measured": "audit.py --json on cached v14 rewrites (dev r0, r1; test rt0, rt1), draft against final",
    "result": "A26 summary section 12-13 of 18-20 drafts -> 0 finals; A2a or A2b closer new in the final in 5 of 76 rewrites (A2a 2, A2b 3)",
-   "reason": "the current skill rarely leaves or adds a closer, so the rule has almost nothing to fix and could not reach p < 0.10 on dev; e2e not run",
+   "reason": "the current skill rarely leaves or adds a closer, so the rule has almost nothing to fix; e2e not run",
    "retry_if": "a skill version whose rewrites add a closer in 15% or more of titles"
   },
   {
@@ -1061,11 +1061,37 @@
    "kind": "rule",
    "target": "SKILL.md",
    "what": "say the literal thing instead of a figure of speech that stands in for it ('temperature is a dial worth turning')",
+   "outcome": "rejected",
+   "measured": "screen only, no e2e run",
+   "result": "no script counts figurative substitution, so neither the drafts nor the cached v14 rewrites could be screened for it",
+   "reason": "no screen shows the tell in our rewrites, so an e2e run would test a rule aimed at something we cannot see in our own output",
+   "retry_if": "a measure of figurative substitution (a judge rubric scored on cached rewrites) showing it in the v14 rewrites"
+  },
+  {
+   "id": "invented-labels",
+   "date": "2026-12-14",
+   "source": "conorbronsdon/avoid-ai-writing@9dec4d1 references/patterns.md Mannered prose, invented labels (#509; OpenAI GPT-6 Astra guide)",
+   "kind": "check",
+   "target": "new TELL",
+   "what": "compound labels coined mid-sentence and never defined ('the supervision paradox', 'exact-head checks')",
    "outcome": "not-measurable",
    "measured": "-",
-   "result": "no script counts figurative substitution, so neither the drafts nor the v14 rewrites can be screened for it",
-   "reason": "an e2e run would test a rule aimed at a tell we cannot see in our own output",
-   "retry_if": "a measure of figurative substitution (a judge rubric scored on cached rewrites) showing it in the v14 rewrites"
+   "result": "no regex separates an undefined coined compound from a term of art or a defined term",
+   "reason": "needs a reader; no script can count it",
+   "retry_if": "a detector of first-use compounds with no definition, scored on human and assistant samples"
+  },
+  {
+   "id": "hard-wrap-artifact",
+   "date": "2026-12-14",
+   "source": "conorbronsdon/avoid-ai-writing@9dec4d1 detector/patterns.js hard-wrap-artifact (#122, #554)",
+   "kind": "check",
+   "target": "new TELL",
+   "what": "prose runs hard-wrapped at a fixed width",
+   "outcome": "not-measurable",
+   "measured": "-",
+   "result": "our corpora are fetched as Markdown from APIs and the samples are saved by script, so line wrapping in them reflects the pipeline, not the writer",
+   "reason": "a formatting artifact of the destination, not of the prose",
+   "retry_if": "samples pasted from an assistant's chat output with their original line breaks"
   }
  ]
 }
