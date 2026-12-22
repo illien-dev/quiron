@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Bring the best of similar skills into quirón, and only what our own scripts measure as an
 improvement. An upstream repo's stars, claims or benchmarks decide what is worth trying,
-never what ships. The rule in `CLAUDE.md` ("The rule for every change") governs everything
+never what ships. The rule in `AGENTS.md` ("The rule for every change") governs everything
 here.
 
 The owner reviews twice: the candidate list (step 4) and the PR (step 8). Everything else
