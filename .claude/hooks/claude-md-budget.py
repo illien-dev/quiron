@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Block any CLAUDE.md in this repo from growing past its token budget.
+"""Block any AGENTS.md in this repo from growing past its token budget.
 
-Runs as a PostToolUse hook (Write/Edit/MultiEdit on a CLAUDE.md) and as a Stop
+CLAUDE.md only references AGENTS.md, which holds the rules.
+
+Runs as a PostToolUse hook (Write/Edit/MultiEdit on an AGENTS.md) and as a Stop
 hook (catches edits made through Bash). Exit 2 sends stderr back to Claude.
 
 No tokenizer ships with the standard library, so the count is an estimate:
@@ -22,11 +24,11 @@ root = os.environ.get("CLAUDE_PROJECT_DIR") or event.get("cwd") or os.getcwd()
 target = (event.get("tool_input") or {}).get("file_path")
 if target:
     inside = os.path.abspath(target).startswith(os.path.abspath(root) + os.sep)
-    if os.path.basename(target) != "CLAUDE.md" or not inside:
+    if os.path.basename(target) != "AGENTS.md" or not inside:
         sys.exit(0)
     paths = [target]
 else:
-    paths = [os.path.join(root, "CLAUDE.md")]
+    paths = [os.path.join(root, "AGENTS.md")]
 
 over = []
 for p in paths:

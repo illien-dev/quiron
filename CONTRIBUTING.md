@@ -31,12 +31,12 @@ Anything new the skill claims needs a source with a published corpus in
 `references/sources.md`, or a run of the scripts that shows it.
 
 The scripts use the Python 3 standard library only. Please don't add dependencies.
-`CLAUDE.md` lists the commands and explains how the files fit together.
+`AGENTS.md` lists the commands and explains how the files fit together.
 
 ## Markdown people read
 
 If you edit a README or any other Markdown written for people, run it through
-`scripts/check.sh` before you commit. `SKILL.md` and `CLAUDE.md` are instructions for the
+`scripts/check.sh` before you commit. `SKILL.md` and `AGENTS.md` are instructions for the
 model, so they don't need it, and neither do the samples in `eval/ai/`.
 
 ## Releases

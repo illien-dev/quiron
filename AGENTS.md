@@ -19,7 +19,7 @@ A change ships only if a measurement shows an improvement. Opinion and "this rea
 
 ## User-facing Markdown
 
-Any Markdown a person reads (READMEs, `CONTRIBUTING.md`, any new one) is written by following the root `SKILL.md`, then run through `scripts/check.sh` before commit. Not model instructions (`SKILL.md`, `CLAUDE.md`), never `eval/ai/` (measurement data).
+Any Markdown a person reads (READMEs, `CONTRIBUTING.md`, any new one) is written by following the root `SKILL.md`, then run through `scripts/check.sh` before commit. Not model instructions (`SKILL.md`, `AGENTS.md`), never `eval/ai/` (measurement data).
 
 ## Commands
 
